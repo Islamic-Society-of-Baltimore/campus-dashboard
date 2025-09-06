@@ -1,0 +1,15 @@
+name = "campus-traffic-dashboard"
+compatibility_date = "2025-01-06"
+
+[site]
+bucket = "./build"
+
+[[r2_buckets]]
+binding = "ASSETS"
+bucket_name = "campus-dashboard-assets"
+
+[env.production]
+name = "campus-traffic-dashboard-prod"
+
+[env.staging]
+name = "campus-traffic-dashboard-staging"
